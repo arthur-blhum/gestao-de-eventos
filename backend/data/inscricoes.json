@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1787550500999",
+    "eventoId": "1787550259144",
+    "usuarioId": "5",
+    "status": "cancelado",
+    "posicaoFila": null,
+    "dataInscricao": "2026-08-24T05:48:20.999Z",
+    "eventoAlterado": true
+  },
+  {
+    "id": "1787785383792",
+    "eventoId": "1787785378491",
+    "usuarioId": "2",
+    "status": "cancelado",
+    "posicaoFila": null,
+    "dataInscricao": "2026-08-26T23:03:03.792Z",
+    "eventoAlterado": false
+  },
+  {
+    "id": "1787788531930",
+    "eventoId": "1787788116948",
+    "usuarioId": "2",
+    "status": "cancelado",
+    "posicaoFila": null,
+    "dataInscricao": "2026-08-26T23:55:31.930Z",
+    "eventoAlterado": false
+  },
+  {
+    "id": "1787790812572",
+    "eventoId": "1787790805351",
+    "usuarioId": "2",
+    "status": "confirmado",
+    "posicaoFila": null,
+    "dataInscricao": "2026-08-27T00:33:32.572Z",
+    "eventoAlterado": false
+  }
+]

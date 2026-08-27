@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1787782651124",
+    "titulo": "teste",
+    "descricao": "teste",
+    "dataHora": "2026-08-28T19:17",
+    "local": "teste",
+    "vagasTotais": 4,
+    "status": "cancelado",
+    "criadoPor": "1"
+  },
+  {
+    "id": "1787785342278",
+    "titulo": "teste",
+    "descricao": "teste",
+    "dataHora": "2026-08-28T20:02",
+    "local": "teste",
+    "vagasTotais": 1,
+    "status": "cancelado",
+    "criadoPor": "1"
+  },
+  {
+    "id": "1787785378491",
+    "titulo": "teste",
+    "descricao": "teste",
+    "dataHora": "2026-08-28T20:02",
+    "local": "teste",
+    "vagasTotais": 7,
+    "status": "cancelado",
+    "criadoPor": "1"
+  },
+  {
+    "id": "1787788116948",
+    "titulo": "teste",
+    "descricao": "teste",
+    "dataHora": "2026-08-28T20:48",
+    "local": "teste",
+    "vagasTotais": 10,
+    "status": "aberto",
+    "criadoPor": "1"
+  },
+  {
+    "id": "1787790805351",
+    "titulo": "teste",
+    "descricao": "teste",
+    "dataHora": "2026-08-28T21:33",
+    "local": "teste",
+    "vagasTotais": 1,
+    "status": "aberto",
+    "criadoPor": "1"
+  }
+]
